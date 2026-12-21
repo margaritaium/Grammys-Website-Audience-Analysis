@@ -21,6 +21,6 @@ Session Duration: 128.50s on Recording Academy and 83.01s on Grammys (vs. 102.85
 
 Demographics: Both skew young (18–34), with Recording Academy slightly stronger in 25–54 and Grammys stronger in 18–24 and 55+.
 
-Device Share (Q2 2023): 68.16% mobile vs. 31.84% desktop on grammy.com.
+Device Share: 68.16% mobile vs. 31.84% desktop on grammy.com.
 
 Recommendation: Keep the two domains separate to preserve targeted engagement and lower bounce rates.
